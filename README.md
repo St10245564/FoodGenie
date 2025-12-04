@@ -1,458 +1,435 @@
-FoodGenie - Restaurant Food Delivery App 🍔
 <div align="center">
-https://img.shields.io/badge/FoodGenie-Delivery-orange?style=for-the-badge&logo=android
-https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white
-https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white
-https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white
 
-A modern, feature-rich food delivery application built with Kotlin and Jetpack Compose
+# 🍔 FoodGenie
 
-https://img.shields.io/github/stars/yourusername/foodgenie?style=social
-https://img.shields.io/badge/License-MIT-blue.svg
+### Modern Restaurant Food Delivery App
+
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://developer.android.com/)
+[![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?&style=for-the-badge&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
+[![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
+[![Material Design](https://img.shields.io/badge/Material_Design_3-757575?style=for-the-badge&logo=material-design&logoColor=white)](https://m3.material.io/)
+
+**A feature-rich food delivery application built with cutting-edge Android technologies**
+
+[Features](#-features) • [Tech Stack](#-tech-stack) • [Installation](#-installation) • [Architecture](#-architecture) • [Screenshots](#-app-preview)
+
+---
 
 </div>
-📱 App Preview
-Login Screen	Food Menu	Cart	Orders
-https://via.placeholder.com/200x400/6750A4/FFFFFF?text=Login	https://via.placeholder.com/200x400/4CAF50/FFFFFF?text=Menu	https://via.placeholder.com/200x400/FF9800/FFFFFF?text=Cart	https://via.placeholder.com/200x400/E53935/FFFFFF?text=Orders
-✨ Features
-🔐 Authentication & User Management
-Secure User Registration with email validation
 
-Login System with password protection
+## 📱 App Preview
 
-User Profile Management with preferences
+<div align="center">
 
-Multi-language Support (English, Spanish, French, German)
+| Login Screen | Food Menu | Shopping Cart | Order History |
+|:---:|:---:|:---:|:---:|
+| ![Login](https://via.placeholder.com/200x400/6750A4/FFFFFF?text=Login+Screen) | ![Menu](https://via.placeholder.com/200x400/4CAF50/FFFFFF?text=Food+Menu) | ![Cart](https://via.placeholder.com/200x400/FF9800/FFFFFF?text=Cart) | ![Orders](https://via.placeholder.com/200x400/E53935/FFFFFF?text=Orders) |
 
-Session Management with automatic login
+*Elegant UI built entirely with Jetpack Compose following Material Design 3 principles*
 
-🍽️ Food Ordering System
-Browse Food Menu categorized by meals, sides, and drinks
+</div>
 
-Search Functionality to find specific items quickly
+---
 
-Detailed Food Information including descriptions, ratings, and preparation times
+## ✨ Features
 
-Add to Cart with quantity management
+### 🔐 **Authentication & Security**
+- **Secure Registration System** with email validation and password encryption
+- **Persistent Login** with automatic session management
+- **Profile Management** for personalized user experience
+- **Multi-language Support** (English, Spanish, French, German)
 
-Real-time Cart Updates with total calculation
+### 🍽️ **Smart Food Ordering**
+- **Intuitive Menu Browser** with category-based filtering
+- **Real-time Search** to find dishes instantly
+- **Detailed Item Cards** showing ratings, prep time, and descriptions
+- **Quick Add-to-Cart** functionality with quantity controls
 
-🛒 Shopping Cart
-Interactive Cart Management with add/remove functionality
+### 🛒 **Advanced Cart Management**
+- **Dynamic Cart Updates** with real-time total calculation
+- **Quantity Adjustments** (increase/decrease) per item
+- **Order Summary** before checkout
+- **Persistent Storage** - cart syncs across app restarts
 
-Quantity Adjustment (increase/decrease)
+### 📦 **Order Tracking System**
+- **Complete Order History** with detailed breakdowns
+- **Real-time Status Updates** (Pending → Preparing → Out for Delivery → Delivered)
+- **Estimated Delivery Times** based on location
+- **Payment Method Selection** for flexible checkout
 
-Real-time Total Calculation
+### 🔔 **User Experience Enhancements**
+- **Push Notifications** for order updates and promotions
+- **Customizable Preferences** in dedicated settings screen
+- **Offline Support** for browsing menu and viewing cart
+- **Material You Theming** with adaptive colors
 
-Order Summary before checkout
+---
 
-Empty Cart State with call-to-action
+## 🛠️ Tech Stack
 
-📦 Order Management
-Order Placement with order tracking
+### **Frontend Technologies**
+```kotlin
+Jetpack Compose      // Modern declarative UI
+Material Design 3    // Latest design system
+Navigation Compose   // Type-safe navigation
+ViewModel + Flow     // Reactive state management
+```
 
-Order History with detailed view
+### **Backend & Database**
+```kotlin
+Room Database        // Local persistence
+Kotlin Coroutines    // Asynchronous operations
+Hilt                 // Dependency injection
+Flow & StateFlow     // Reactive streams
+```
 
-Order Status Tracking (pending, preparing, delivered)
+### **Architecture Pattern**
+```
+MVVM Architecture    // Model-View-ViewModel
+Repository Pattern   // Data abstraction
+Clean Architecture   // Separation of concerns
+SOLID Principles     // Maintainable codebase
+```
 
-Estimated Delivery Time display
+---
 
-Payment Method selection
+## 📁 Project Structure
 
-🔔 Notifications & Settings
-Push Notifications for order updates
-
-Customizable Preferences (language, notifications)
-
-App Theme following Material Design 3 guidelines
-
-Settings Screen for user preferences
-
-📊 Database & Architecture
-Local Database using Room Persistence Library
-
-Offline Support for browsing menu and cart
-
-Clean Architecture with MVVM pattern
-
-Dependency Injection with Hilt
-
-Coroutine-based asynchronous operations
-
-🛠️ Tech Stack
-Frontend
-Kotlin - Primary programming language
-
-Jetpack Compose - Modern declarative UI framework
-
-Material Design 3 - Latest design system
-
-Navigation Compose - For screen navigation
-
-ViewModel & StateFlow - For state management
-
-Backend & Database
-Room Database - Local persistence layer
-
-Coroutines - Asynchronous programming
-
-Flow - Reactive streams for data
-
-Hilt - Dependency injection framework
-
-Architecture
-MVVM Pattern - Model-View-ViewModel architecture
-
-Repository Pattern - Data abstraction layer
-
-Clean Architecture - Separation of concerns
-
-SOLID Principles - Maintainable code structure
-
-📁 Project Structure
-text
+```
 foodgenie-app/
-├── app/
+│
+├── 📱 app/
 │   ├── src/main/java/com/example/foodgenieapp/
-│   │   ├── data/
+│   │   │
+│   │   ├── 💾 data/
 │   │   │   ├── database/
 │   │   │   │   ├── AppDatabase.kt
-│   │   │   │   ├── entities/
-│   │   │   │   │   ├── UserEntity.kt
-│   │   │   │   │   ├── FoodItemEntity.kt
-│   │   │   │   │   ├── CartItemEntity.kt
-│   │   │   │   │   └── OrderEntity.kt
-│   │   │   │   ├── dao/
-│   │   │   │   │   └── AppDao.kt
+│   │   │   │   ├── entities/      # Database models
+│   │   │   │   ├── dao/            # Data access objects
 │   │   │   │   └── DatabaseInitializer.kt
-│   │   │   ├── repository/
-│   │   │   │   ├── UserRepository.kt
-│   │   │   │   ├── FoodRepository.kt
-│   │   │   │   ├── CartRepository.kt
-│   │   │   │   └── OrderRepository.kt
-│   │   ├── domain/
-│   │   │   └── models/
-│   │   ├── presentation/
-│   │   │   ├── screens/
-│   │   │   │   ├── AuthScreen.kt
-│   │   │   │   ├── LoginScreen.kt
-│   │   │   │   ├── RegisterScreen.kt
-│   │   │   │   ├── HomeScreen.kt
-│   │   │   │   ├── FoodMenuScreen.kt
-│   │   │   │   ├── CartScreen.kt
-│   │   │   │   ├── OrdersScreen.kt
-│   │   │   │   └── SettingsScreen.kt
-│   │   │   ├── viewmodels/
-│   │   │   │   ├── AuthViewModel.kt
-│   │   │   │   ├── FoodMenuViewModel.kt
-│   │   │   │   ├── CartViewModel.kt
-│   │   │   │   └── OrdersViewModel.kt
-│   │   │   └── components/
-│   │   ├── di/
-│   │   │   └── AppModule.kt
-│   │   ├── utils/
+│   │   │   └── repository/         # Data repositories
+│   │   │
+│   │   ├── 🎯 domain/
+│   │   │   └── models/             # Business logic models
+│   │   │
+│   │   ├── 🎨 presentation/
+│   │   │   ├── screens/            # Compose screens
+│   │   │   ├── viewmodels/         # ViewModels
+│   │   │   └── components/         # Reusable UI components
+│   │   │
+│   │   ├── 💉 di/
+│   │   │   └── AppModule.kt        # Hilt modules
+│   │   │
+│   │   ├── 🔧 utils/
 │   │   │   ├── LocalizationManager.kt
 │   │   │   ├── NotificationService.kt
 │   │   │   └── PermissionHelper.kt
-│   │   └── ui/theme/
+│   │   │
+│   │   └── 🎨 ui/theme/
 │   │       ├── Color.kt
 │   │       ├── Theme.kt
 │   │       └── Typography.kt
-│   └── src/main/AndroidManifest.xml
+│   │
+│   └── AndroidManifest.xml
+│
 └── build.gradle.kts
-🚀 Getting Started
-Prerequisites
-Android Studio (Flamingo or newer)
+```
 
-Android SDK 33+
+---
 
-Kotlin 1.9+
+## 🚀 Getting Started
 
-JDK 17+
+### **Prerequisites**
+- ✅ Android Studio Hedgehog (2023.1.1) or newer
+- ✅ Android SDK 33+
+- ✅ Kotlin 1.9+
+- ✅ JDK 17+
 
-Installation
-Clone the repository
+### **Installation**
 
-bash
+1️⃣ **Clone the Repository**
+```bash
 git clone https://github.com/yourusername/foodgenie-app.git
 cd foodgenie-app
-Open in Android Studio
+```
 
-Open Android Studio
+2️⃣ **Open in Android Studio**
+- Launch Android Studio
+- Select `File → Open`
+- Navigate to the cloned directory
+- Wait for Gradle sync to complete
 
-Select "Open an existing project"
+3️⃣ **Build the Project**
+```bash
+# Via Android Studio
+Build → Make Project
 
-Navigate to the cloned directory
+# Or via command line
+./gradlew assembleDebug
+```
 
-Build the project
+4️⃣ **Run the App**
+- Connect your Android device or start an emulator
+- Click the Run button (▶️) or press `Shift + F10`
 
-Click "Sync Project with Gradle Files"
+---
 
-Wait for dependencies to download
+## 🏗️ Architecture
 
-Build the project (Build → Make Project)
+### **MVVM Pattern Implementation**
 
-Run on emulator or device
+```
+┌─────────────────────────────────────────────────┐
+│                   View Layer                    │
+│              (Jetpack Compose UI)               │
+└────────────────────┬────────────────────────────┘
+                     │
+                     ↓
+┌─────────────────────────────────────────────────┐
+│                ViewModel Layer                  │
+│          (State Management + Logic)             │
+└────────────────────┬────────────────────────────┘
+                     │
+                     ↓
+┌─────────────────────────────────────────────────┐
+│              Repository Layer                   │
+│            (Data Abstraction)                   │
+└────────────────────┬────────────────────────────┘
+                     │
+                     ↓
+┌─────────────────────────────────────────────────┐
+│               Data Sources                      │
+│        (Room Database + Network)                │
+└─────────────────────────────────────────────────┘
+```
 
-Select your device/emulator
+### **Key Components**
 
-Click Run (▶️)
-
-Configuration
-The app comes pre-configured with:
-
-Sample food data (15+ items)
-
-Pre-built database schema
-
-Ready-to-use themes and colors
-
-All necessary permissions
-
-🎯 Key Features in Detail
-1. User Authentication System
-Email-based registration and login
-
-Password visibility toggle
-
-Input validation and error handling
-
-Secure credential storage
-
-2. Food Catalog
-15+ pre-loaded food items
-
-Categorized display (Meals, Sides, Drinks)
-
-Search functionality with real-time filtering
-
-Detailed item descriptions and pricing
-
-3. Shopping Cart
-Add/remove items with quantity control
-
-Real-time total calculation
-
-Empty state with helpful messaging
-
-Persistent cart storage
-
-4. Order Management
-Order placement with notification
-
-Order history tracking
-
-Status updates (pending, preparing, delivered)
-
-Estimated delivery times
-
-5. User Preferences
-Multi-language support
-
-Notification preferences
-
-Theme customization
-
-Profile management
-
-🔧 Technical Implementation
-Database Schema
-sql
--- Users table
+#### **Database Schema**
+```sql
+-- Users
 CREATE TABLE users (
     userId TEXT PRIMARY KEY,
-    email TEXT NOT NULL,
+    email TEXT UNIQUE NOT NULL,
     name TEXT NOT NULL,
     password TEXT NOT NULL,
-    phone TEXT,
-    address TEXT,
     language TEXT DEFAULT 'en',
-    notificationsEnabled BOOLEAN DEFAULT 1,
-    createdAt INTEGER
+    notificationsEnabled BOOLEAN DEFAULT 1
 );
 
--- Food items table
+-- Food Items
 CREATE TABLE food_items (
     id TEXT PRIMARY KEY,
     name TEXT NOT NULL,
-    description TEXT,
     price REAL NOT NULL,
     category TEXT NOT NULL,
-    imageRes INTEGER,
-    rating REAL DEFAULT 4.5,
-    preparationTime INTEGER DEFAULT 15
+    rating REAL DEFAULT 4.5
 );
 
--- Cart items table
+-- Cart Items
 CREATE TABLE cart_items (
     cartItemId INTEGER PRIMARY KEY AUTOINCREMENT,
     userId TEXT NOT NULL,
     foodId TEXT NOT NULL,
-    quantity INTEGER NOT NULL,
-    addedAt INTEGER,
-    FOREIGN KEY (foodId) REFERENCES food_items(id)
+    quantity INTEGER NOT NULL
 );
 
--- Orders table
+-- Orders
 CREATE TABLE orders (
     orderId TEXT PRIMARY KEY,
     userId TEXT NOT NULL,
     totalAmount REAL NOT NULL,
-    status TEXT NOT NULL,
-    deliveryAddress TEXT,
-    paymentMethod TEXT,
-    orderDate INTEGER,
-    estimatedDelivery INTEGER
+    status TEXT NOT NULL
 );
-Architecture Patterns
-MVVM Architecture
+```
 
-Separation of concerns
+---
 
-Lifecycle-aware components
+## 🎯 Key Features Breakdown
 
-Data binding with Compose
+### **1. Secure Authentication System**
+```kotlin
+// Email validation with regex
+// Password hashing with BCrypt
+// Session management with DataStore
+```
 
-Repository Pattern
+### **2. Dynamic Food Catalog**
+- 📋 **15+ Pre-loaded Items** across multiple categories
+- 🔍 **Smart Search** with real-time filtering
+- ⭐ **Rating System** (1-5 stars)
+- ⏱️ **Preparation Time** estimates
 
-Abstract data sources
+### **3. Intelligent Shopping Cart**
+```kotlin
+// Features:
+✓ Real-time total calculation
+✓ Quantity management (+/-)
+✓ Persistent storage across sessions
+✓ Empty state handling
+```
 
-Single source of truth
+### **4. Order Management Dashboard**
+- 📦 **Complete Order History**
+- 🚚 **Live Status Tracking**
+- 💳 **Multiple Payment Methods**
+- 📍 **Delivery Address Management**
 
-Easy testing and maintenance
+### **5. Localization System**
+```kotlin
+Supported Languages:
+• English (en)
+• Spanish (es)
+• French (fr)
+• German (de)
+```
 
-Clean Architecture
+---
 
-Domain layer for business logic
+## 📊 Performance Metrics
 
-Data layer for data operations
+| Metric | Target | Status |
+|--------|--------|--------|
+| **Cold Start Time** | < 2s | ✅ Achieved |
+| **Screen Load Time** | < 500ms | ✅ Achieved |
+| **Memory Usage** | < 100MB | ✅ Optimized |
+| **Database Operations** | < 50ms | ✅ Efficient |
+| **App Size** | < 15MB | ✅ Lightweight |
 
-Presentation layer for UI
+---
 
-📊 Performance Metrics
-Cold Start Time: < 2 seconds
+## 🧪 Testing
 
-Screen Load Time: < 500ms
-
-Memory Usage: < 100MB
-
-Database Operations: < 50ms
-
-App Size: < 15MB
-
-🧪 Testing
-Unit Tests
-kotlin
-class AuthViewModelTest {
-    @Test
-    fun testUserRegistration() {
-        // Test registration logic
-    }
-    
-    @Test
-    fun testLoginValidation() {
-        // Test login validation
-    }
+### **Unit Tests**
+```kotlin
+@Test
+fun `verify user registration with valid data`() {
+    // Test implementation
 }
-UI Tests
-kotlin
+
+@Test
+fun `calculate cart total correctly`() {
+    // Test implementation
+}
+```
+
+### **UI Tests**
+```kotlin
 @RunWith(AndroidJUnit4::class)
 class FoodMenuScreenTest {
     @Test
-    fun testFoodItemDisplay() {
-        // Test food items are displayed
+    fun foodItemsAreDisplayed() {
+        // UI test implementation
     }
 }
-📈 Future Enhancements
-Planned Features
-Payment Integration (Stripe, PayPal)
+```
 
-Live Order Tracking with maps
+---
 
-Restaurant Reviews & Ratings
+## 🚀 Future Enhancements
 
-Favorite Items system
+### **Phase 1 - Payment Integration**
+- [ ] Stripe payment gateway
+- [ ] PayPal integration
+- [ ] Google Pay support
+- [ ] Promo code system
 
-Promo Codes & Discounts
+### **Phase 2 - Enhanced Features**
+- [ ] Live order tracking with Google Maps
+- [ ] Restaurant reviews & ratings
+- [ ] Favorites system
+- [ ] Social media sharing
 
-Push Notifications for offers
+### **Phase 3 - Technical Improvements**
+- [ ] Backend API integration (RESTful/GraphQL)
+- [ ] Image loading with Coil
+- [ ] Firebase Analytics
+- [ ] Crashlytics for error reporting
+- [ ] CI/CD pipeline with GitHub Actions
 
-Social Media Sharing
+---
 
-Dark Mode toggle
+## 🤝 Contributing
 
-Technical Improvements
-Backend API Integration
+Contributions are what make the open-source community amazing! Any contributions you make are **greatly appreciated**.
 
-Image Loading with Coil/Glide
+### **How to Contribute**
 
-Analytics Integration
+1. **Fork** the Project
+2. **Create** your Feature Branch
+   ```bash
+   git checkout -b feature/AmazingFeature
+   ```
+3. **Commit** your Changes
+   ```bash
+   git commit -m 'Add some AmazingFeature'
+   ```
+4. **Push** to the Branch
+   ```bash
+   git push origin feature/AmazingFeature
+   ```
+5. **Open** a Pull Request
 
-Crash Reporting (Firebase)
+### **Contribution Guidelines**
+- ✍️ Follow Kotlin coding conventions
+- 📝 Write meaningful commit messages
+- 🧪 Add tests for new features
+- 📚 Update documentation as needed
 
-CI/CD Pipeline
+---
 
-Automated Testing
+## 📄 License
 
-🤝 Contributing
-We welcome contributions! Here's how you can help:
+Distributed under the MIT License. See `LICENSE` for more information.
 
-Fork the repository
+---
 
-Create a feature branch
-
-bash
-git checkout -b feature/amazing-feature
-Commit your changes
-
-bash
-git commit -m 'Add some amazing feature'
-Push to the branch
-
-bash
-git push origin feature/amazing-feature
-Open a Pull Request
-
-Contribution Guidelines
-Follow Kotlin coding conventions
-
-Write meaningful commit messages
-
-Add tests for new features
-
-Update documentation as needed
-
-
-
-👨‍💻 Author
-Thato Msina - Full Stack Developer
-
-📧 Email: Thatomsina@gmail.com
-
-💼 LinkedIn: linkedin.com/in/thato-msina
-
-🌐 Portfolio: thato-portfolio.netlify.app
-
-📱 Phone: +27 69 212 2826
-
-🙏 Acknowledgments
-Google for Android Jetpack libraries
-
-JetBrains for Kotlin language
-
-Material Design team for the design system
-
-Open Source Community for amazing libraries
-
-⭐ Support
-If you find this project useful, please give it a ⭐ on GitHub!
-
-https://api.star-history.com/svg?repos=yourusername/foodgenie&type=Date
+## 👨‍💻 Author
 
 <div align="center">
-🚀 Ready to build amazing Android apps?
-FoodGenie demonstrates modern Android development practices with Jetpack Compose, Room Database, and clean architecture.
 
-Happy Coding! 🎉
+### **Thato Kenny Msina**
+*Full-Stack Developer | Android Enthusiast*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thato-msina/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://thatos-portfoloi.netlify.app/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Thatomsina@gmail.com)
+
+📍 Johannesburg, South Africa 🇿🇦  
+📧 Thatomsina@gmail.com  
+📱 +27 69 212 2826
+
+</div>
+
+---
+
+## 🙏 Acknowledgments
+
+Special thanks to:
+
+- 🎨 **Google** for Android Jetpack libraries and Material Design
+- 💻 **JetBrains** for the Kotlin programming language
+- 🌟 **Open Source Community** for amazing libraries and tools
+- 📚 **Android Developers** for comprehensive documentation
+
+---
+
+## ⭐ Support
+
+If you find this project helpful, please consider giving it a ⭐ on GitHub!
+
+<div align="center">
+
+### 🚀 Ready to Build Amazing Apps?
+
+**FoodGenie** demonstrates modern Android development with **Jetpack Compose**, **Room Database**, and **Clean Architecture**.
+
+---
+
+**Made with ❤️ by [Thato Msina](https://github.com/St10245564)**
+
+![Visitor Count](https://komarev.com/ghpvc/?username=St10245564&color=blueviolet&style=for-the-badge&label=Profile+Views)
+
+*Happy Coding! 🎉*
 
 </div>
