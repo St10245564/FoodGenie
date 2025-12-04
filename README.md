@@ -136,7 +136,7 @@ foodgenie-app/
 
 1️⃣ **Clone the Repository**
 ```bash
-git clone https://github.com/yourusername/foodgenie-app.git
+git clone https://github.com/St10245564/FoodGenie.git
 cd foodgenie-app
 ```
 
