@@ -17,19 +17,6 @@
 
 </div>
 
-## 📱 App Preview
-
-<div align="center">
-
-| Login Screen | Food Menu | Shopping Cart | Order History |
-|:---:|:---:|:---:|:---:|
-| ![Login](https://via.placeholder.com/200x400/6750A4/FFFFFF?text=Login+Screen) | ![Menu](https://via.placeholder.com/200x400/4CAF50/FFFFFF?text=Food+Menu) | ![Cart](https://via.placeholder.com/200x400/FF9800/FFFFFF?text=Cart) | ![Orders](https://via.placeholder.com/200x400/E53935/FFFFFF?text=Orders) |
-
-*Elegant UI built entirely with Jetpack Compose following Material Design 3 principles*
-
-</div>
-
----
 
 ## ✨ Features
 
